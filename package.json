@@ -1,0 +1,14 @@
+{
+  "name": "cybershield-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CyberShield AI - Your Digital Bodyguard, Before You Click.",
+  "scripts": {
+    "dev:server": "npm.cmd --prefix server run dev",
+    "dev:client": "npm.cmd --prefix client run dev",
+    "build": "npm.cmd --prefix server run build && npm.cmd --prefix client run build",
+    "typecheck": "npm.cmd --prefix server run typecheck && npm.cmd --prefix client run typecheck",
+    "lint": "npm.cmd --prefix server run lint && npm.cmd --prefix client run lint",
+    "test": "npm.cmd --prefix server run test && npm.cmd --prefix client run test"
+  }
+}
